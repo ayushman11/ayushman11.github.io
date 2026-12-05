@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
-  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/site.css?v=2">
   <script>
     try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
   </script>
@@ -47,6 +47,7 @@
       <li><a href="#education">Education</a></li>
       <li><a href="#honors">Honors</a></li>
       <li><a href="#scores">Test scores</a></li>
+      <li><a href="#outside">Outside work</a></li>
     </ul>
     <button class="theme-toggle" type="button" id="theme-toggle">Dark mode</button>
   </aside>
@@ -56,7 +57,7 @@
       <h2>About</h2>
       <p class="lede">I'm a software engineer at Goldman Sachs in Bengaluru, where I build MCP servers and AI tooling for risk and margin.</p>
       <p>Before that I was at Deutsche Bank, working on anti-financial-crime systems and cloud infrastructure on Google Cloud. I graduated from IIT Bombay in 2024 with a B.Tech in chemical engineering and a minor in computer science and engineering.</p>
-      <p>More detail is in my <a href="assets/pdf/Ayushman_Choudhary_Resume.pdf">CV</a>.</p>
+      <p>More details are in my <a href="assets/pdf/Ayushman_Choudhary_Resume.pdf">CV</a>.</p>
     </section>
 
     <section id="news">
@@ -112,7 +113,7 @@
       </div>
 
       <div class="xp">
-        <div class="entry-head"><h3>Speezy</h3><span class="when">Mumbai</span></div>
+        <div class="entry-head"><h3>Speezy (startup)</h3><span class="when">Mumbai</span></div>
         <div class="xp-sub">Sponsorship platform for creators and college fests</div>
         <ul class="roles">
           <li><span>Head of Technology</span><time>Feb – May 2023</time></li>
@@ -275,8 +276,7 @@
 
     <section id="outside">
       <h2>Outside work</h2>
-      <p>I run <a href="https://www.instagram.com/_popcorn_approved/">Popcorn Approved</a>, an Instagram page about movies.</p>
-      <p>Air rifle shooting, distance running (three 10Ks and two half marathons so far), squash, and trekking in the Himalayas.</p>
+      <p>I talk about movies on <a href="https://www.instagram.com/_popcorn_approved/">Popcorn Approved</a>, my Instagram page. I've shot air rifle since school and competed at the national level. These days I mostly run, with three 10Ks and two half marathons so far, play squash, and trek in the Himalayas, where I've summited Kedarkantha.</p>
     </section>
   </main>
 
@@ -308,15 +308,28 @@
     if ("IntersectionObserver" in window && links.length) {
       var map = {};
       links.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
+      function setActive(a) {
+        links.forEach(function (l) { l.classList.remove("active"); });
+        a.classList.add("active");
+        var bar = a.closest(".toc");
+        if (bar && bar.scrollWidth > bar.clientWidth) {
+          bar.scrollTo({ left: a.parentNode.offsetLeft - (bar.clientWidth - a.parentNode.offsetWidth) / 2, behavior: "smooth" });
+        }
+      }
+      function atBottom() {
+        return window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+      }
       var obs = new IntersectionObserver(function (entries) {
+        if (atBottom()) return;
         entries.forEach(function (e) {
-          if (e.isIntersecting) {
-            links.forEach(function (a) { a.classList.remove("active"); });
-            var a = map[e.target.id]; if (a) a.classList.add("active");
-          }
+          if (e.isIntersecting && map[e.target.id]) setActive(map[e.target.id]);
         });
       }, { rootMargin: "-20% 0px -70% 0px" });
       document.querySelectorAll("main section").forEach(function (s) { obs.observe(s); });
+      window.addEventListener("scroll", function () {
+        var last = links[links.length - 1];
+        if (atBottom() && !last.classList.contains("active")) setActive(last);
+      }, { passive: true });
     }
   })();
 </script>
