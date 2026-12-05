@@ -211,3 +211,5 @@ table.scores td:last-child, table.scores th:last-child { width: 1%; white-space:
 .badge { display: inline-block; font-family: var(--sans); font-size: 0.75rem; font-weight: 500; color: var(--accent); margin: 2px 0 4px; }
 .flag { font-style: normal; font-family: var(--sans); font-size: 0.6875rem; font-weight: 500; color: var(--accent); background: var(--accent-soft); border-radius: 4px; padding: 1px 6px; margin-left: 6px; white-space: nowrap; }
 .table-intro { margin: 18px 0 6px; }
+td .code a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 2px; }
+td .code a:hover { color: var(--accent); text-decoration-color: currentColor; }
