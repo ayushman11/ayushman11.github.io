@@ -187,3 +187,22 @@ footer { grid-column: 2; font-family: var(--sans); font-size: 0.75rem; color: va
 
 table.scores td:first-child { width: 30%; }
 table.scores td:last-child, table.scores th:last-child { width: 1%; white-space: nowrap; font-family: var(--sans); font-size: 0.8125rem; color: var(--muted); padding-right: 0; }
+
+/* Experience timeline */
+.xp { margin-bottom: 24px; }
+.xp:last-child { margin-bottom: 0; }
+.xp h3 { font-size: 1.0625rem; font-weight: 600; margin: 0; }
+.xp-sub { color: var(--muted); font-style: italic; font-size: 0.975rem; margin: 1px 0 0; }
+.roles { list-style: none; margin: 10px 0 0 4px; padding: 0 0 0 18px; border-left: 2px solid var(--faint); }
+.roles li { position: relative; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: var(--sans); font-size: 0.875rem; padding: 3px 0; }
+.roles li::before { content: ""; position: absolute; left: -24px; top: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+.roles time { color: var(--muted); font-size: 0.8125rem; white-space: nowrap; }
+.entry > p { margin: 2px 0 4px; }
+
+/* Honors and scores */
+.awards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; }
+.awards li { display: flex; flex-direction: column; }
+.awards .t { font-weight: 600; font-size: 1rem; line-height: 1.35; }
+.awards .m { font-family: var(--sans); font-size: 0.8125rem; color: var(--muted); }
+@media (max-width: 600px) { .awards { grid-template-columns: 1fr; } }
+.xp .entry-head .when { font-family: var(--sans); font-size: 0.8125rem; color: var(--muted); white-space: nowrap; }

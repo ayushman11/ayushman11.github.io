@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ayushman Choudhary</title>
-  <meta name="description" content="Ayushman Choudhary is a software engineer at Goldman Sachs working on LLM tooling, retrieval and distributed backends. IIT Bombay, 2024.">
+  <meta name="description" content="Ayushman Choudhary is a software engineer at Goldman Sachs building MCP servers and AI tooling for risk. IIT Bombay, 2024.">
   <meta property="og:title" content="Ayushman Choudhary">
-  <meta property="og:description" content="Software engineer at Goldman Sachs. LLM tooling, retrieval and distributed backends. IIT Bombay, 2024.">
+  <meta property="og:description" content="Software engineer at Goldman Sachs. MCP servers and AI tooling for risk. IIT Bombay, 2024.">
   <meta property="og:image" content="https://ayushman11.github.io/assets/img/headshot.jpg">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#fcfcfa" media="(prefers-color-scheme: light)">
@@ -40,12 +40,9 @@
     <ul class="toc" aria-label="Sections">
       <li><a href="#about">About</a></li>
       <li><a href="#news">News</a></li>
-      <li><a href="#education">Education</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#research">Research</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#writing">Writing</a></li>
-      <li><a href="#leadership">Leadership</a></li>
       <li><a href="#classes">Classes</a></li>
       <li><a href="#honors">Honors</a></li>
       <li><a href="#scores">Test scores</a></li>
@@ -56,97 +53,93 @@
   <main>
     <section id="about">
       <h2>About</h2>
-      <p class="lede">I'm a software engineer at Goldman Sachs in Bengaluru, where I build AI infrastructure for risk management.</p>
-      <p>My main project is a production MCP server that exposes more than ten internal risk tools to LLMs. Around it I built retrieval over the firm's risk methodology documents and a regression suite that scores the system's answers with an LLM judge, so changes to prompts or tools can be checked before they ship.</p>
-      <p>Before Goldman I spent a year at Deutsche Bank building backend systems for anti-financial-crime detection on Google Cloud. I graduated from IIT Bombay in 2024 with a B.Tech in chemical engineering and a minor in computer science and engineering.</p>
+      <p class="lede">I'm a software engineer at Goldman Sachs in Bengaluru, where I build MCP servers and AI tooling for risk and margin.</p>
+      <p>Before that I was at Deutsche Bank, working on anti-financial-crime systems and cloud infrastructure on Google Cloud. I graduated from IIT Bombay in 2024 with a B.Tech in chemical engineering and a minor in computer science and engineering.</p>
+      <p>More detail is in my <a href="assets/pdf/Ayushman_Choudhary_Resume.pdf">CV</a>.</p>
     </section>
 
     <section id="news">
       <h2>News</h2>
       <ul class="news">
         <li><time>Nov 2026</time><span>Promoted to Associate at Goldman Sachs.</span></li>
-        <li><time>Nov 2025</time><span>Our team's GCP Cost Defender reached the finals of the Deutsche Bank Innovation World Cup, finishing in the top six of 220+ ideas.</span></li>
-        <li><time>Oct 2025</time><span>Joined Goldman Sachs in Bengaluru as a software engineer on risk infrastructure.</span></li>
-        <li><time>Jul 2025</time><span>Published my first article, <a href="https://medium.com/@ayushman11022002/think-in-threads-a-java-developers-introduction-to-concurrency-f6d2666c743a">Think in Threads</a>, an introduction to Java concurrency.</span></li>
-        <li><time>Jul 2025</time><span>Built Apna Gullak with my team at the Deutsche Bank Global Hackathon 2025 (Hack for Financial Inclusion).</span></li>
-        <li><time>Aug 2024</time><span>My Deutsche Bank capstone, a counterparty data management system, was certified with distinction.</span></li>
-        <li><time>Jul 2024</time><span>Joined Deutsche Bank in Pune as a software engineer.</span></li>
+        <li><time>Nov 2025</time><span>Our team reached the finals of the Deutsche Bank Innovation World Cup.</span></li>
+        <li><time>Oct 2025</time><span>Joined Goldman Sachs in Bengaluru.</span></li>
+        <li><time>Jul 2025</time><span>Published <a href="https://medium.com/@ayushman11022002/think-in-threads-a-java-developers-introduction-to-concurrency-f6d2666c743a">Think in Threads</a>, my first article, on Java concurrency.</span></li>
+        <li><time>Jul 2025</time><span>Built Apna Gullak at the Deutsche Bank Global Hackathon 2025.</span></li>
         <li><time>May 2024</time><span>Graduated from IIT Bombay.</span></li>
+        <li><time>2023</time><span>Speezy, where I led technology, was <a href="https://www.cnbctv18.com/startup/meet-speezy-an-iit-bombay-startup-with-the-aim-of-making-sponsorships-easy-16204481.htm">featured on CNBC TV18</a>.</span></li>
       </ul>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <div class="entry">
-        <div class="entry-head"><h3>Indian Institute of Technology Bombay</h3><span class="when">Nov 2020 – May 2024</span></div>
-        <div class="sub"><span>B.Tech. in Chemical Engineering, Minor in Computer Science and Engineering</span><span>GPA 8.75 / 10</span></div>
-      </div>
     </section>
 
     <section id="experience">
       <h2>Experience</h2>
 
-      <div class="entry">
-        <div class="entry-head"><h3>Goldman Sachs, Software Engineer</h3><span class="when">Oct 2025 – Present</span></div>
-        <div class="sub"><span>AI-native infrastructure for risk management. Associate since Nov 2026, Analyst before that.</span><span>Bengaluru, India</span></div>
-        <ul>
-          <li>Built and deployed a production MCP server exposing 10+ enterprise risk tools, with schema-aware asynchronous query orchestration, dependency-aware parallel execution and automatic correction of malformed LLM queries (FastMCP, asyncio, Pydantic).</li>
-          <li>Built a retrieval platform over proprietary risk methodology documents using BM25 and latent semantic analysis.</li>
-          <li>Wrote the server's regression suite: property-based tests, contract and prompt-drift checks, and an MLflow LLM-as-a-judge evaluation over 60 questions and 300 expected facts that scores 94–95% on accuracy, data use and reasoning.</li>
-          <li>Migrating risk datasets from Sybase IQ to a cloud lakehouse with batch and continuous ingestion, and shipping risk-monitoring views used by risk managers for daily portfolio oversight.</li>
+      <div class="xp">
+        <div class="entry-head"><h3>Goldman Sachs</h3><span class="when">Bengaluru</span></div>
+        <div class="xp-sub">AI infrastructure for risk management</div>
+        <ul class="roles">
+          <li><span>Software Engineer, Associate</span><time>Nov 2026 – Present</time></li>
+          <li><span>Software Engineer, Analyst</span><time>Oct 2025 – Nov 2026</time></li>
         </ul>
       </div>
 
-      <div class="entry">
-        <div class="entry-head"><h3>Deutsche Bank, Software Engineer (Analyst)</h3><span class="when">Jul 2024 – Oct 2025</span></div>
-        <div class="sub"><span>Backend systems for anti-financial-crime detection</span><span>Pune, India</span></div>
-        <ul>
-          <li>Designed a real-time log-triage pipeline in which Pub/Sub fans logs out to stateless Cloud Run consumers and a Vertex AI classifier decides what gets stored. Monthly log volume fell from 162.7 TB to 13.7 TB (about 92%), and logging spend from €57K to €4.3K a month.</li>
-          <li>Built the cost model for rolling the same design out to 15+ similar environments, projected at about €45M in savings over five years.</li>
-          <li>Owned onboarding and deployment of JupyterHub on Google Cloud for six internal projects.</li>
+      <div class="xp">
+        <div class="entry-head"><h3>Deutsche Bank</h3><span class="when">Pune and Bengaluru</span></div>
+        <div class="xp-sub">Anti-financial crime and cloud infrastructure</div>
+        <ul class="roles">
+          <li><span>Software Engineer, Analyst</span><time>Jul 2024 – Oct 2025</time></li>
+          <li><span>Software Engineer Intern</span><time>May – Jul 2023</time></li>
         </ul>
       </div>
 
-      <div class="entry">
-        <div class="entry-head"><h3>Amity Software Limited, Software Engineer (Freelance)</h3><span class="when">Jun – Jul 2024</span></div>
-        <div class="sub"><span>Crew Management System for Delhi Metro Rail Corporation</span><span>Noida, India</span></div>
-        <p>Shipped mobile modules used by more than 4,000 crew members: real-time equipment tracking, leave and attendance capture, and grievance workflows.</p>
-        <div class="actions"><a href="https://play.google.com/store/apps/details?id=com.dmrc.dmrc_cms">Play Store</a></div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head"><h3>Deutsche Bank, Software Engineer (Intern)</h3><span class="when">May – Jul 2023</span></div>
-        <div class="sub"><span>Cash Settlement Engine</span><span>Bengaluru, India</span></div>
-        <p>Load-tested the settlement engine with Gatling, ramping trade request rates to measure end-to-end latency across microservices over Google Pub/Sub. The internship ended with a pre-placement offer.</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head"><h3>Fogteams, Machine Learning Engineer (Intern)</h3><span class="when">May – Jul 2022</span></div>
-        <div class="sub"><span>Slack assistant for a video conferencing app</span><span>Remote</span></div>
-        <p>Led a small team building a Rasa assistant. Its NLU model was trained on real conversations and 100+ stories and handled task retrieval, reminders and meeting scheduling. I also added server-side pagination, which cut load times on large datasets by up to 80%.</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head"><h3>Electroshoe, Web3 Engineer (Intern)</h3><span class="when">Dec 2021 – Feb 2022</span></div>
-        <div class="sub"><span>NFT marketplace MVP</span><span>Remote</span></div>
-        <p>Built a marketplace where users could view, mint and share NFT collections. Lazy minting kept costs down, payments went through an internal wallet or MetaMask, and after comparing Arweave, IPFS and Pinata the storage choice cut costs by 27%.</p>
-        <div class="actions"><a href="https://drive.google.com/drive/folders/1dlb49VPFypPQEoISybSAelyZfJgp9AU1?usp=sharing">demo</a></div>
-      </div>
-    </section>
-
-    <section id="research">
-      <h2>Research and development</h2>
-      <div class="entry">
-        <div class="entry-head"><h3>The Humanoid Project, IIT Bombay</h3><span class="when">Mar 2022 – Apr 2024</span></div>
-        <div class="sub"><span>Student team building a social humanoid robot</span><span>Advisor: Prof. Prasanna Gandhi</span></div>
-        <p>I joined as an AI developer in 2022, led the AI subsystem as project lead through 2023, and was overall coordinator for my final year. As coordinator I ran recruitment, technical events and fundraising, and raised ₹1.5 lakh (about $1,800) in the first funding round. My technical work was on the robot's perception and voice interface:</p>
-        <ul>
-          <li>Ensembled a custom YOLOv5 detector with a COCO-pretrained one and resolved the class collisions between them, reaching 0.95 validation mAP.</li>
-          <li>Fine-tuned a BERT classifier that maps spoken commands to intents with over 98% precision.</li>
-          <li>Built a Rasa conversational agent on top of Mozilla DeepSpeech for end-to-end voice interaction.</li>
+      <div class="xp">
+        <div class="entry-head"><h3>Amity Software Limited</h3><span class="when">Noida</span></div>
+        <div class="xp-sub">Crew management app for Delhi Metro Rail Corporation</div>
+        <ul class="roles">
+          <li><span>App Developer, Freelance</span><time>Jun – Jul 2024</time></li>
         </ul>
-        <div class="actions"><a href="https://github.com/The-Humanoid-Project">GitHub organization</a><a href="https://drive.google.com/file/d/1JvBF9MCNLk6kJCRz5s-XZbWoSUIdsAAP/view?usp=sharing">project overview</a></div>
-        <ul class="tags"><li>YOLOv5</li><li>BERT</li><li>Rasa</li><li>DeepSpeech</li><li>Python</li></ul>
+      </div>
+
+      <div class="xp">
+        <div class="entry-head"><h3>The Humanoid Project, IIT Bombay</h3><span class="when">Mumbai</span></div>
+        <div class="xp-sub">Student team building a social humanoid robot</div>
+        <ul class="roles">
+          <li><span>Overall Coordinator</span><time>Nov 2023 – Apr 2024</time></li>
+          <li><span>Project Lead, AI</span><time>Nov 2022 – Oct 2023</time></li>
+          <li><span>AI Developer</span><time>Mar – Nov 2022</time></li>
+        </ul>
+      </div>
+
+      <div class="xp">
+        <div class="entry-head"><h3>Speezy</h3><span class="when">Mumbai</span></div>
+        <div class="xp-sub">Sponsorship platform for creators and college fests</div>
+        <ul class="roles">
+          <li><span>Head of Technology</span><time>Feb – May 2023</time></li>
+        </ul>
+      </div>
+
+      <div class="xp">
+        <div class="entry-head"><h3>Fogteams</h3><span class="when">Remote</span></div>
+        <div class="xp-sub">Conversational assistant for a video conferencing app</div>
+        <ul class="roles">
+          <li><span>Machine Learning Engineer Intern</span><time>May – Jul 2022</time></li>
+        </ul>
+      </div>
+
+      <div class="xp">
+        <div class="entry-head"><h3>Institute Cultural Council, IIT Bombay</h3><span class="when">Mumbai</span></div>
+        <div class="xp-sub">Web presence of the institute's cultural clubs</div>
+        <ul class="roles">
+          <li><span>Web Convener</span><time>Feb 2021 – Mar 2022</time></li>
+        </ul>
+      </div>
+
+      <div class="xp">
+        <div class="entry-head"><h3>Electroshoe</h3><span class="when">Remote</span></div>
+        <div class="xp-sub">NFT marketplace</div>
+        <ul class="roles">
+          <li><span>Web3 Engineer Intern</span><time>Dec 2021 – Feb 2022</time></li>
+        </ul>
       </div>
     </section>
 
@@ -154,42 +147,44 @@
       <h2>Projects</h2>
 
       <div class="entry">
-        <div class="entry-head"><h3>BullZen trading platform</h3><span class="when">In progress</span></div>
-        <div class="sub"><span>Personal project</span><span></span></div>
-        <p>A stock trading platform built as Spring Boot microservices. The user, order and stock services are running, with JWT authentication and Kafka events for account changes. I'm now building the matching engine, with funds reserved when an order is placed and idempotent order handling.</p>
+        <div class="entry-head"><h3>BullZen</h3><span class="when">In progress</span></div>
+        <p>A stock trading platform built as microservices.</p>
         <div class="actions"><a href="https://github.com/ayushman11/bullzen-user-service">user service</a><a href="https://github.com/ayushman11/bullzen-order-service">order service</a><a href="https://github.com/ayushman11/bullzen-stock-service">stock service</a></div>
-        <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>Kafka</li><li>PostgreSQL</li></ul>
+        <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>PostgreSQL</li></ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head"><h3>Humanoid robot vision and voice</h3><span class="when">2022 – 2024</span></div>
+        <p>Object detection and a voice interface for the campus robot.</p>
+        <div class="actions"><a href="https://github.com/The-Humanoid-Project">organization</a><a href="https://github.com/The-Humanoid-Project/VisionStack">vision</a><a href="https://github.com/The-Humanoid-Project/THP-Chatbot">chatbot</a><a href="https://github.com/The-Humanoid-Project/speech-recognition-toolkit">speech</a></div>
+        <ul class="tags"><li>YOLOv5</li><li>BERT</li><li>Rasa</li><li>DeepSpeech</li></ul>
       </div>
 
       <div class="entry">
         <div class="entry-head"><h3>Apna Gullak</h3><span class="when">Jul 2025</span></div>
-        <div class="sub"><span>Deutsche Bank Global Hackathon 2025, Hack for Financial Inclusion</span><span>Team of 7</span></div>
-        <p>A mobile platform for daily wage earners who work outside formal banking. Users track their earnings, deposit money into bank accounts through agents and earn carbon credits by turning in recyclable material, which companies can buy to offset their footprint. We built it from scratch during the hackathon.</p>
+        <p>A savings and banking app for daily wage earners, built at a Deutsche Bank hackathon.</p>
         <ul class="tags"><li>Spring Boot</li><li>React Native</li><li>PostgreSQL</li><li>Firebase</li></ul>
       </div>
 
       <div class="entry">
-        <div class="entry-head"><h3>CounterParty data management system</h3><span class="when">Aug 2024</span></div>
-        <div class="sub"><span>Capstone project, certified with distinction</span><span>Deutsche Bank</span></div>
-        <p>A system that ingests, manages and retrieves financial entity data. I built the Spring Batch ingestion pipeline, which handles 3,000 to 5,000 records per second, and role-based access control with Keycloak and Spring Security.</p>
-        <div class="actions"><span class="note">Code is Deutsche Bank property and not public.</span></div>
-        <ul class="tags"><li>Java</li><li>Spring Batch</li><li>Spring Security</li><li>Keycloak</li></ul>
-      </div>
-
-      <div class="entry">
         <div class="entry-head"><h3>Gas sensor array drift</h3><span class="when">Nov 2023</span></div>
-        <div class="sub"><span>Course project, CL 688 Artificial Intelligence in Process Engineering</span><span>Instructor: Prof. Sharad Bhartiya</span></div>
-        <p>Worked with a 36-month sensor drift benchmark of 13,910 samples from 16 sensors and 128 features. Using steady-state and transient features, a neural network classified six gases with 99.5% test accuracy against 95% for a decision tree, and regression models predicted CO and methane concentrations in dynamic mixtures with R² ≈ 0.996.</p>
+        <p>Classifying gases and predicting their concentrations from drifting sensor data.</p>
         <!-- Add once the repo has code: <div class="actions"><a href="https://github.com/ayushman11/Gas-Sensor-Array">code</a></div> -->
-        <ul class="tags"><li>Python</li><li>Neural networks</li><li>Decision trees</li><li>Regression</li></ul>
+        <ul class="tags"><li>Python</li><li>Machine learning</li></ul>
       </div>
 
       <div class="entry">
-        <div class="entry-head"><h3>Perlman's spanning tree protocol</h3><span class="when">Sep 2021</span></div>
-        <div class="sub"><span>Course project, CS 224 Computer Networks</span><span>Instructor: Prof. Varsha Apte</span></div>
-        <p>Simulated the distributed algorithm in C++. Bridges exchange BPDUs to elect a root and assign root, designated and blocked ports. The simulation built a loop-free spanning tree on every test topology, converging in 3.2 rounds on average for up to 9 bridges and 26 LANs.</p>
+        <div class="entry-head"><h3>Athena</h3><span class="when">2021</span></div>
+        <p>A learning portal for IIT Bombay's cultural clubs.</p>
+        <div class="actions"><a href="https://github.com/ayushman11/Athena">code</a></div>
+        <ul class="tags"><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head"><h3>Spanning tree protocol</h3><span class="when">Sep 2021</span></div>
+        <p>A simulation of Perlman's loop-free bridging algorithm.</p>
         <div class="actions"><a href="https://github.com/ayushman11/Spanning-Tree-Protocol">code</a></div>
-        <ul class="tags"><li>C++</li><li>Distributed algorithms</li><li>Networking</li></ul>
+        <ul class="tags"><li>C++</li><li>Distributed algorithms</li></ul>
       </div>
     </section>
 
@@ -197,28 +192,7 @@
       <h2>Writing</h2>
       <div class="entry">
         <div class="entry-head"><h3><a href="https://medium.com/@ayushman11022002/think-in-threads-a-java-developers-introduction-to-concurrency-f6d2666c743a">Think in Threads: A Java Developer's Introduction to Concurrency</a></h3><span class="when">Jul 2025</span></div>
-        <div class="sub"><span>Medium</span><span></span></div>
-        <p>An introduction to multithreading in Java for developers meeting concurrency for the first time, written after I had struggled with it myself for a long time.</p>
-      </div>
-    </section>
-
-    <section id="leadership">
-      <h2>Leadership</h2>
-
-      <div class="entry">
-        <div class="entry-head"><h3>Speezy, Head of Technology</h3><span class="when">Feb – May 2023</span></div>
-        <div class="sub"><span>Platform connecting creators, college fests and events with sponsors</span><span></span></div>
-        <p>Built and deployed the website with OTP-based login, and it drew 75K+ views in its first week. I also recruited and trained the student tech team. CNBC TV18 later featured Speezy as a new startup in the digital space.</p>
-        <div class="actions"><a href="https://www.cnbctv18.com/startup/meet-speezy-an-iit-bombay-startup-with-the-aim-of-making-sponsorships-easy-16204481.htm">CNBC TV18 article</a></div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-head"><h3>Institute Cultural Council, Web Convener</h3><span class="when">Feb 2021 – Mar 2022</span></div>
-        <div class="sub"><span>Web presence of IIT Bombay's cultural clubs and events</span><span>IIT Bombay</span></div>
-        <p>Rebuilt the council's web portal and 12+ club websites from requirements gathered from 50+ members. I also led full-stack development of Athena, a learning portal offering courses and workshops from 10+ clubs to more than 10,000 students.</p>
-        <div class="actions"><a href="https://github.com/ayushman11/Athena">Athena code</a></div>
-        <!-- Athena demo video (Drive file 1ba9BqaSN-qqX8GPDTRvjAFutHJD-d31t) is not publicly shared; add it back once it is. -->
-
+        <div class="xp-sub">Medium</div>
       </div>
     </section>
 
@@ -232,9 +206,9 @@
             <tr><td>Introduction to Machine Learning<span class="code">CS 419</span></td><td>Regression, classification, neural networks and clustering</td></tr>
             <tr><td>Design and Analysis of Algorithms<span class="code">CS 218</span></td><td>Greedy methods, dynamic programming, graph algorithms and NP-completeness</td></tr>
             <tr><td>Data Structures and Algorithms<span class="code">CS 213</span></td><td>Trees, heaps, hashing, graphs, sorting and searching</td></tr>
-            <tr><td>Computer Networks<span class="code">CS 224</span></td><td>Network layers, routing and transport protocols. The spanning tree project above came from this course.</td></tr>
+            <tr><td>Computer Networks<span class="code">CS 224</span></td><td>Network layers, routing and transport protocols</td></tr>
             <tr><td>Foundations of Network Security and Cryptography<span class="code">CS 742</span></td><td>Symmetric and public-key cryptography, authentication and secure protocols</td></tr>
-            <tr><td>Artificial Intelligence in Process Engineering<span class="code">CL 688</span></td><td>Machine learning on process and sensor data, including the gas sensor project above</td></tr>
+            <tr><td>Artificial Intelligence in Process Engineering<span class="code">CL 688</span></td><td>Machine learning on process and sensor data</td></tr>
             <tr><td>Introduction to Data Analysis<span class="code">CL 202</span></td><td>Probability, statistics, estimation and hypothesis testing</td></tr>
             <tr><td>Optimization<span class="code">CL 603</span></td><td>Linear and nonlinear optimization methods</td></tr>
           </tbody>
@@ -243,33 +217,40 @@
     </section>
 
     <section id="honors">
-      <h2>Honors</h2>
-      <ul class="honors">
-        <li>Top-six finalist among 220+ ideas and 770+ participants in the Deutsche Bank Innovation World Cup, with GCP Cost Defender, an AI-driven framework that cuts cloud costs from low-value logs and unused storage <span class="yr">2025</span></li>
-        <li>Department rank 16 of 150+ in chemical engineering over the full B.Tech, after ranks 9 (2020–21) and 11 (2021–22) <span class="yr">2024</span></li>
-        <li>KVPY fellowship, the Government of India's national science fellowship <span class="yr">2020</span></li>
-        <li>Renowned Shot in 10 m air rifle (youth men) at the 61st National Shooting Championship <span class="yr">2017</span></li>
+      <h2>Honors and awards</h2>
+      <ul class="awards">
+        <li><span class="t">Innovation World Cup finalist</span><span class="m">Deutsche Bank · 2025</span></li>
+        <li><span class="t">Department Rank 16</span><span class="m">IIT Bombay · 2024</span></li>
+        <li><span class="t">Vice Chair, Futuristic Crisis Committee</span><span class="m">MCGS Model UN · 2024</span></li>
+        <li><span class="t">Department Rank 11</span><span class="m">IIT Bombay · 2022</span></li>
+        <li><span class="t">Gold, Squash</span><span class="m">Aavhan, IIT Bombay · 2022</span></li>
+        <li><span class="t">Department Rank 9</span><span class="m">IIT Bombay · 2021</span></li>
+        <li><span class="t">Special Mention, Game Dev Hackathon</span><span class="m">WnCC, IIT Bombay · 2021</span></li>
+        <li><span class="t">KVPY Fellowship</span><span class="m">Government of India · 2020</span></li>
+        <li><span class="t">Dewas Senior Prize</span><span class="m">The Daly College · 2018</span></li>
+        <li><span class="t">Renowned Shot, 10 m Air Rifle</span><span class="m">National Rifle Association of India · 2017</span></li>
+        <li><span class="t">NCC Certificate A</span><span class="m">Ministry of Defence · 2017</span></li>
+        <li><span class="t">Vice Chair, UNHRC</span><span class="m">Daly College Model UN · 2017</span></li>
       </ul>
-      <p style="margin-top:14px">Outside work I've run three 10Ks and two half marathons, summited Kedarkantha in the Himalayas and won gold in squash at Aavhan, IIT Bombay's sports festival. I've also vice-chaired committees at two Model UN conferences.</p>
     </section>
 
     <section id="scores">
       <h2>Test scores</h2>
-      <div class="table-wrap">
-        <table class="scores">
-          <thead><tr><th>Test</th><th>Result</th><th>Year</th></tr></thead>
-          <tbody>
-            <tr><td>GRE</td><td>322 / 340, with 169 / 170 in Quantitative Reasoning</td><td>2024</td></tr>
-            <tr><td>JEE Advanced</td><td>All India Rank 1974 among 150,000+ candidates</td><td>2020</td></tr>
-            <tr><td>JEE Main</td><td>99.82 percentile among 1,000,000+ candidates</td><td>2020</td></tr>
-            <tr><td>KVPY</td><td>All India Rank 511, awarded the fellowship</td><td>2020</td></tr>
-            <tr><td>BITSAT</td><td>391 / 450</td><td>2020</td></tr>
-            <tr><td>Manipal Entrance Test</td><td>All India Rank 14 (686 / 800)</td><td>2020</td></tr>
-            <tr><td>CBSE Class XII</td><td>95%, with 100 in mathematics (top 0.1% of 500,000+)</td><td>2020</td></tr>
-            <tr><td>CBSE Class X</td><td>97.4%, first in school</td><td>2018</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <ul class="awards">
+        <li><span class="t">GRE 322 / 340</span><span class="m">Quant 169 / 170 · 2024</span></li>
+        <li><span class="t">JEE Advanced, AIR 1974</span><span class="m">2020</span></li>
+        <li><span class="t">JEE Main, 99.82 percentile</span><span class="m">2020</span></li>
+        <li><span class="t">KVPY, AIR 511</span><span class="m">2020</span></li>
+        <li><span class="t">BITSAT 391 / 450</span><span class="m">2020</span></li>
+        <li><span class="t">Manipal Entrance Test, AIR 14</span><span class="m">2020</span></li>
+        <li><span class="t">CBSE Class XII, 95%</span><span class="m">100 in mathematics · 2020</span></li>
+        <li><span class="t">CBSE Class X, 97.4%</span><span class="m">2018</span></li>
+      </ul>
+    </section>
+
+    <section id="outside">
+      <h2>Outside work</h2>
+      <p>Air rifle shooting, distance running (three 10Ks and two half marathons so far), squash, and trekking in the Himalayas.</p>
     </section>
   </main>
 
