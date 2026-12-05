@@ -44,9 +44,11 @@
       <li><a href="#experience">Experience</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#writing">Writing</a></li>
       <li><a href="#leadership">Leadership</a></li>
       <li><a href="#classes">Classes</a></li>
       <li><a href="#honors">Honors</a></li>
+      <li><a href="#scores">Test scores</a></li>
     </ul>
     <button class="theme-toggle" type="button" id="theme-toggle">Dark mode</button>
   </aside>
@@ -62,8 +64,11 @@
     <section id="news">
       <h2>News</h2>
       <ul class="news">
+        <li><time>Nov 2026</time><span>Promoted to Associate at Goldman Sachs.</span></li>
+        <li><time>Nov 2025</time><span>Our team's GCP Cost Defender reached the finals of the Deutsche Bank Innovation World Cup, finishing in the top six of 220+ ideas.</span></li>
         <li><time>Oct 2025</time><span>Joined Goldman Sachs in Bengaluru as a software engineer on risk infrastructure.</span></li>
-        <li><time>2025</time><span>Top-six finalist among 220+ ideas and 770+ participants in the Deutsche Bank Innovation World Cup.</span></li>
+        <li><time>Jul 2025</time><span>Published my first article, <a href="https://medium.com/@ayushman11022002/think-in-threads-a-java-developers-introduction-to-concurrency-f6d2666c743a">Think in Threads</a>, an introduction to Java concurrency.</span></li>
+        <li><time>Jul 2025</time><span>Built Apna Gullak with my team at the Deutsche Bank Global Hackathon 2025 (Hack for Financial Inclusion).</span></li>
         <li><time>Aug 2024</time><span>My Deutsche Bank capstone, a counterparty data management system, was certified with distinction.</span></li>
         <li><time>Jul 2024</time><span>Joined Deutsche Bank in Pune as a software engineer.</span></li>
         <li><time>May 2024</time><span>Graduated from IIT Bombay.</span></li>
@@ -82,8 +87,8 @@
       <h2>Experience</h2>
 
       <div class="entry">
-        <div class="entry-head"><h3>Goldman Sachs, Software Engineer (Associate)</h3><span class="when">Oct 2025 – Present</span></div>
-        <div class="sub"><span>AI-native infrastructure for risk management</span><span>Bengaluru, India</span></div>
+        <div class="entry-head"><h3>Goldman Sachs, Software Engineer</h3><span class="when">Oct 2025 – Present</span></div>
+        <div class="sub"><span>AI-native infrastructure for risk management. Associate since Nov 2026, Analyst before that.</span><span>Bengaluru, India</span></div>
         <ul>
           <li>Built and deployed a production MCP server exposing 10+ enterprise risk tools, with schema-aware asynchronous query orchestration, dependency-aware parallel execution and automatic correction of malformed LLM queries (FastMCP, asyncio, Pydantic).</li>
           <li>Built a retrieval platform over proprietary risk methodology documents using BM25 and latent semantic analysis.</li>
@@ -133,8 +138,8 @@
       <h2>Research and development</h2>
       <div class="entry">
         <div class="entry-head"><h3>The Humanoid Project, IIT Bombay</h3><span class="when">Mar 2022 – Apr 2024</span></div>
-        <div class="sub"><span>Overall Coordinator, student team building a social humanoid robot</span><span>Advisor: Prof. Prasanna Gandhi</span></div>
-        <p>I coordinated the team for two years across technical work, recruitment and fundraising, and secured $1,800 in institute funding. My own technical work was on the robot's perception and voice interface:</p>
+        <div class="sub"><span>Student team building a social humanoid robot</span><span>Advisor: Prof. Prasanna Gandhi</span></div>
+        <p>I joined as an AI developer in 2022, led the AI subsystem as project lead through 2023, and was overall coordinator for my final year. As coordinator I ran recruitment, technical events and fundraising, and raised ₹1.5 lakh (about $1,800) in the first funding round. My technical work was on the robot's perception and voice interface:</p>
         <ul>
           <li>Ensembled a custom YOLOv5 detector with a COCO-pretrained one and resolved the class collisions between them, reaching 0.95 validation mAP.</li>
           <li>Fine-tuned a BERT classifier that maps spoken commands to intents with over 98% precision.</li>
@@ -154,6 +159,13 @@
         <p>A stock trading platform built as Spring Boot microservices. The user, order and stock services are running, with JWT authentication and Kafka events for account changes. I'm now building the matching engine, with funds reserved when an order is placed and idempotent order handling.</p>
         <div class="actions"><a href="https://github.com/ayushman11/bullzen-user-service">user service</a><a href="https://github.com/ayushman11/bullzen-order-service">order service</a><a href="https://github.com/ayushman11/bullzen-stock-service">stock service</a></div>
         <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>Kafka</li><li>PostgreSQL</li></ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head"><h3>Apna Gullak</h3><span class="when">Jul 2025</span></div>
+        <div class="sub"><span>Deutsche Bank Global Hackathon 2025, Hack for Financial Inclusion</span><span>Team of 7</span></div>
+        <p>A mobile platform for daily wage earners who work outside formal banking. Users track their earnings, deposit money into bank accounts through agents and earn carbon credits by turning in recyclable material, which companies can buy to offset their footprint. We built it from scratch during the hackathon.</p>
+        <ul class="tags"><li>Spring Boot</li><li>React Native</li><li>PostgreSQL</li><li>Firebase</li></ul>
       </div>
 
       <div class="entry">
@@ -181,13 +193,22 @@
       </div>
     </section>
 
+    <section id="writing">
+      <h2>Writing</h2>
+      <div class="entry">
+        <div class="entry-head"><h3><a href="https://medium.com/@ayushman11022002/think-in-threads-a-java-developers-introduction-to-concurrency-f6d2666c743a">Think in Threads: A Java Developer's Introduction to Concurrency</a></h3><span class="when">Jul 2025</span></div>
+        <div class="sub"><span>Medium</span><span></span></div>
+        <p>An introduction to multithreading in Java for developers meeting concurrency for the first time, written after I had struggled with it myself for a long time.</p>
+      </div>
+    </section>
+
     <section id="leadership">
       <h2>Leadership</h2>
 
       <div class="entry">
         <div class="entry-head"><h3>Speezy, Head of Technology</h3><span class="when">Feb – May 2023</span></div>
         <div class="sub"><span>Platform connecting creators, college fests and events with sponsors</span><span></span></div>
-        <p>Built and deployed the website with OTP-based login, and it reached 75K+ users in its first week. CNBC TV18 later featured Speezy as a new startup in the digital space.</p>
+        <p>Built and deployed the website with OTP-based login, and it drew 75K+ views in its first week. I also recruited and trained the student tech team. CNBC TV18 later featured Speezy as a new startup in the digital space.</p>
         <div class="actions"><a href="https://www.cnbctv18.com/startup/meet-speezy-an-iit-bombay-startup-with-the-aim-of-making-sponsorships-easy-16204481.htm">CNBC TV18 article</a></div>
       </div>
 
@@ -224,12 +245,31 @@
     <section id="honors">
       <h2>Honors</h2>
       <ul class="honors">
-        <li>Top-six finalist among 220+ ideas and 770+ participants, Deutsche Bank Innovation World Cup <span class="yr">2025</span></li>
-        <li>All India Rank 1974 in JEE Advanced and 99.82 percentile in JEE Main, among about a million candidates <span class="yr">2020</span></li>
-        <li>KVPY fellowship, the Government of India's national science fellowship, with All India Rank 511 <span class="yr">2020</span></li>
-        <li>Top 0.1% of 500,000+ candidates in the CBSE Class XII mathematics examination <span class="yr">2020</span></li>
+        <li>Top-six finalist among 220+ ideas and 770+ participants in the Deutsche Bank Innovation World Cup, with GCP Cost Defender, an AI-driven framework that cuts cloud costs from low-value logs and unused storage <span class="yr">2025</span></li>
+        <li>Department rank 16 of 150+ in chemical engineering over the full B.Tech, after ranks 9 (2020–21) and 11 (2021–22) <span class="yr">2024</span></li>
+        <li>KVPY fellowship, the Government of India's national science fellowship <span class="yr">2020</span></li>
+        <li>Renowned Shot in 10 m air rifle (youth men) at the 61st National Shooting Championship <span class="yr">2017</span></li>
       </ul>
-      <p style="margin-top:14px">Outside work I'm a national-level air rifle shooter who competed at the 61st National Shooting Championship. I've run three 10Ks and two half marathons, summited Kedarkantha in the Himalayas and won the IIT Bombay squash league.</p>
+      <p style="margin-top:14px">Outside work I've run three 10Ks and two half marathons, summited Kedarkantha in the Himalayas and won gold in squash at Aavhan, IIT Bombay's sports festival. I've also vice-chaired committees at two Model UN conferences.</p>
+    </section>
+
+    <section id="scores">
+      <h2>Test scores</h2>
+      <div class="table-wrap">
+        <table class="scores">
+          <thead><tr><th>Test</th><th>Result</th><th>Year</th></tr></thead>
+          <tbody>
+            <tr><td>GRE</td><td>322 / 340, with 169 / 170 in Quantitative Reasoning</td><td>2024</td></tr>
+            <tr><td>JEE Advanced</td><td>All India Rank 1974 among 150,000+ candidates</td><td>2020</td></tr>
+            <tr><td>JEE Main</td><td>99.82 percentile among 1,000,000+ candidates</td><td>2020</td></tr>
+            <tr><td>KVPY</td><td>All India Rank 511, awarded the fellowship</td><td>2020</td></tr>
+            <tr><td>BITSAT</td><td>391 / 450</td><td>2020</td></tr>
+            <tr><td>Manipal Entrance Test</td><td>All India Rank 14 (686 / 800)</td><td>2020</td></tr>
+            <tr><td>CBSE Class XII</td><td>95%, with 100 in mathematics (top 0.1% of 500,000+)</td><td>2020</td></tr>
+            <tr><td>CBSE Class X</td><td>97.4%, first in school</td><td>2018</td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
   </main>
 
